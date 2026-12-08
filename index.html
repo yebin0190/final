@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>얼렁뚱땅 우당탕탕</title>
+
+    <!-- 1. Reset CSS -->
+    <link rel="stylesheet" href="./style/reset.css" />
+
+    <!-- 2. Main CSS -->
+    <link rel="stylesheet" href="./style/style.css" />
+
+    <!-- 3. jQuery Library -->
+    <script
+      src="https://code.jquery.com/jquery-4.0.0.min.js"
+      integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao="
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- 4. My JavaScript -->
+    <script src="./js/script.js" defer></script>
+  </head>
+
+  <body>
+    <div class="poster">
+      <!-- 메인 종이 -->
+      <img src="./assets/title.png" class="title-paper" />
+
+      <!-- 제목 글자 영역 -->
+      <div class="title-letters">
+        <!-- 전시 소개 문구 -->
+        <div class="description-area">
+          <img src="./assets/textbox.png" class="object textbox" />
+          <img src="./assets/text.png" class="object description-text" />
+        </div>
+
+        <!-- 주변 소품 및 안내 문구 -->
+        <div class="decorations">
+          <!-- 알람시계 -->
+          <img src="./assets/clock1.png" class="object clock" id="clock" />
+
+          <!-- 커피컵 -->
+          <img src="./assets/cup1.png" class="object cup" id="cup" />
+
+          <!-- 휴대폰 -->
+          <img
+            src="./assets/phone2.png"
+            class="object phone phone2"
+            id="phone2"
+          />
+
+          <img
+            src="./assets/phone1.png"
+            class="object phone phone1"
+            id="phone1"
+          />
+
+          <!-- 전시 일정 메모 -->
+          <div class="memo-area">
+            <img src="./assets/memo.png" class="object memo" />
+            <img src="./assets/period.png" class="object period" />
+            <img src="./assets/place.png" class="object place" />
+          </div>
+        </div>
+
+        <!-- 제목 글자 -->
+        <img src="./assets/title1.svg" class="letter letter1" />
+        <img src="./assets/title2.svg" class="letter letter2" />
+        <img src="./assets/title4.svg" class="letter letter4" />
+        <img src="./assets/title3.svg" class="letter letter3" />
+        <img src="./assets/title9.svg" class="letter letter9" />
+        <img src="./assets/title6.svg" class="letter letter6" />
+        <img src="./assets/title5.svg" class="letter letter5" />
+        <img src="./assets/title8.svg" class="letter letter8" />
+        <img src="./assets/title7.svg" class="letter letter7" />
+      </div>
+      <!-- 전시 주최 및 문의 정보 -->
+      <div class="exhibition-credits">
+        <div class="credit-item">
+          <span class="credit-label">HOSTED BY</span>
+          <span class="credit-info">DAILY CULTURE LAB</span>
+        </div>
+
+        <div class="credit-divider"></div>
+
+        <div class="credit-item">
+          <span class="credit-label">ORGANIZED BY</span>
+          <span class="credit-info">EXHIBITION PLANNING TEAM</span>
+        </div>
+
+        <div class="credit-divider"></div>
+
+        <div class="credit-item">
+          <span class="credit-label">CONTACT</span>
+          <span class="credit-info">exhibition@example.com</span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
